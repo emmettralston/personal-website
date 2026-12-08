@@ -18,7 +18,7 @@ export const site = {
     lede: 'Away from a screen.',
     paragraphs: [
       'Away from school and work I enjoy spending time outside and in creative outlets. I grew up in Washington State skiing, fishing, backpacking, basically anything outdoors, and I cherish the moments I get to spend in the outdoors with friends and family.',
-      'On a chill night in I enjoy playing guitar, cooking, and have recently taken up urban sketching. Much of what I enjoy about these things is the creative outlet they provide. There is creativity in so much of what we do, and I find these hobbies let me bring that same curiosity and creative expression into other parts of my life.',
+      'On a night in I enjoy playing guitar, cooking, and have recently taken up urban sketching. Much of what I enjoy about these things is the creative outlet they provide. There is creativity in so much of what we do, and I find these hobbies let me bring that same curiosity and creative expression into other parts of my life.',
     ],
   },
 }
